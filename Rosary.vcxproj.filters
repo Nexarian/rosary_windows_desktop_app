@@ -1,0 +1,207 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{ba052c59-84f8-4adb-8d33-0710520654f4}</UniqueIdentifier>
+      <Extensions>cpp;c;cxx;def;odl;idl;hpj;bat;asm</Extensions>
+    </Filter>
+    <Filter Include="Source Files\Beads">
+      <UniqueIdentifier>{57436e51-591e-40be-95ed-5ebc58389193}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Multi-State">
+      <UniqueIdentifier>{0d3284d1-a6d6-4430-9706-4e0e2e7960d7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Aero-Compatibility">
+      <UniqueIdentifier>{564aec1c-65ec-4e0e-8ef9-7d0493b56dad}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Scheduling Engine">
+      <UniqueIdentifier>{a115622f-d30e-4cd2-a816-96408f34db10}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{3beabca6-139b-47cc-8739-6a7ac9a1a2a3}</UniqueIdentifier>
+      <Extensions>h;hpp;hxx;hm;inl;inc</Extensions>
+    </Filter>
+    <Filter Include="Header Files\Beads">
+      <UniqueIdentifier>{1b17261a-bfbd-421b-83fe-75dab02a3f6f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Aero-Compatibility">
+      <UniqueIdentifier>{f31b5765-b69d-40dd-86df-85b3d5c00f9e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Multi-State">
+      <UniqueIdentifier>{5c9f3176-9989-4881-abcb-b93c75baa2eb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{9d6b12f7-4c9f-475f-9d09-39dede38765d}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;jpg;jpeg;jpe;manifest</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="CDirectSoundOgg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="PhysicalRosary.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Prayer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="PrayerManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Rosary.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="RosaryDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="RosaryPicture.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="RosaryPictureManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="stdafx.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="BeadManager.cpp">
+      <Filter>Source Files\Beads</Filter>
+    </ClCompile>
+    <ClCompile Include="BeadNode.cpp">
+      <Filter>Source Files\Beads</Filter>
+    </ClCompile>
+    <ClCompile Include="CenterPieceBead.cpp">
+      <Filter>Source Files\Beads</Filter>
+    </ClCompile>
+    <ClCompile Include="HailMaryBead.cpp">
+      <Filter>Source Files\Beads</Filter>
+    </ClCompile>
+    <ClCompile Include="OurFatherBead.cpp">
+      <Filter>Source Files\Beads</Filter>
+    </ClCompile>
+    <ClCompile Include="PlaceholderBead.cpp">
+      <Filter>Source Files\Beads</Filter>
+    </ClCompile>
+    <ClCompile Include="RosaryBead.cpp">
+      <Filter>Source Files\Beads</Filter>
+    </ClCompile>
+    <ClCompile Include="TheCross.cpp">
+      <Filter>Source Files\Beads</Filter>
+    </ClCompile>
+    <ClCompile Include="CenterBeadMultiState.cpp">
+      <Filter>Source Files\Multi-State</Filter>
+    </ClCompile>
+    <ClCompile Include="MultiStateDescriptor.cpp">
+      <Filter>Source Files\Multi-State</Filter>
+    </ClCompile>
+    <ClCompile Include="OurFatherMultiState.cpp">
+      <Filter>Source Files\Multi-State</Filter>
+    </ClCompile>
+    <ClCompile Include="BufferedPaint.cpp">
+      <Filter>Source Files\Aero-Compatibility</Filter>
+    </ClCompile>
+    <ClCompile Include="ButtonOverride.cpp">
+      <Filter>Source Files\Aero-Compatibility</Filter>
+    </ClCompile>
+    <ClCompile Include="CalendarOverride.cpp">
+      <Filter>Source Files\Aero-Compatibility</Filter>
+    </ClCompile>
+    <ClCompile Include="Easter.cpp">
+      <Filter>Source Files\Scheduling Engine</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="CDirectSoundOgg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Easter.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="PhysicalRosary.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Prayer.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="PrayerManager.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Resource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Rosary.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="RosaryDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="RosaryPicture.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="RosaryPictureManager.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="stdafx.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="BeadManager.h">
+      <Filter>Header Files\Beads</Filter>
+    </ClInclude>
+    <ClInclude Include="BeadNode.h">
+      <Filter>Header Files\Beads</Filter>
+    </ClInclude>
+    <ClInclude Include="CenterPieceBead.h">
+      <Filter>Header Files\Beads</Filter>
+    </ClInclude>
+    <ClInclude Include="HailMaryBead.h">
+      <Filter>Header Files\Beads</Filter>
+    </ClInclude>
+    <ClInclude Include="OurFatherBead.h">
+      <Filter>Header Files\Beads</Filter>
+    </ClInclude>
+    <ClInclude Include="PlaceholderBead.h">
+      <Filter>Header Files\Beads</Filter>
+    </ClInclude>
+    <ClInclude Include="RosaryBead.h">
+      <Filter>Header Files\Beads</Filter>
+    </ClInclude>
+    <ClInclude Include="TheCross.h">
+      <Filter>Header Files\Beads</Filter>
+    </ClInclude>
+    <ClInclude Include="BufferedPaint.h">
+      <Filter>Header Files\Aero-Compatibility</Filter>
+    </ClInclude>
+    <ClInclude Include="ButtonOverride.h">
+      <Filter>Header Files\Aero-Compatibility</Filter>
+    </ClInclude>
+    <ClInclude Include="CalendarOverride.h">
+      <Filter>Header Files\Aero-Compatibility</Filter>
+    </ClInclude>
+    <ClInclude Include="CenterBeadMultiState.h">
+      <Filter>Header Files\Multi-State</Filter>
+    </ClInclude>
+    <ClInclude Include="MultiStateDescriptor.h">
+      <Filter>Header Files\Multi-State</Filter>
+    </ClInclude>
+    <ClInclude Include="OurFatherMultiState.h">
+      <Filter>Header Files\Multi-State</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="res\Rosary.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\Rosary.rc2">
+      <Filter>Resource Files</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="Rosary.rc">
+      <Filter>Resource Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuildStep Include="res\Rosary.manifest">
+      <Filter>Resource Files</Filter>
+    </CustomBuildStep>
+  </ItemGroup>
+</Project>

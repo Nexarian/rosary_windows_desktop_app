@@ -1,0 +1,241 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// English (U.S.) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+#ifdef _WIN32
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+#pragma code_page(1252)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)\r\n"
+    "LANGUAGE 9, 1\r\n"
+    "#pragma code_page(1252)\r\n"
+    "#include ""res\\Rosary.rc2""  // non-Microsoft Visual C++ edited resources\r\n"
+    "#include ""afxres.rc""         // Standard components\r\n"
+    "#endif\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_ABOUTBOX DIALOGEX 0, 0, 235, 114
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "About Rosary"
+FONT 8, "MS Shell Dlg", 0, 0, 0x1
+BEGIN
+    ICON            128,IDC_STATIC,11,17,20,20
+    LTEXT           "Rosary Version 1.0 No Revision Necessary Since Eternity",IDC_STATIC,40,10,119,17,SS_NOPREFIX
+    LTEXT           "Copyright (C) Genesis by:\n\nThe Holy Father\nJesus Christ\nThe Holy Spirit\nBlessed Virgin Mary\n",IDC_STATIC,40,38,119,51
+    DEFPUSHBUTTON   "OK",IDOK,178,7,50,16,WS_GROUP
+END
+
+IDD_ROSARY_DIALOG DIALOGEX 0, 0, 731, 494
+STYLE DS_SETFONT | DS_MODALFRAME | DS_SETFOREGROUND | DS_3DLOOK | DS_FIXEDSYS | DS_CENTER | WS_MINIMIZEBOX | WS_VISIBLE | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+EXSTYLE WS_EX_APPWINDOW
+CAPTION "Rosary"
+FONT 8, "MS Shell Dlg", 0, 0, 0x1
+BEGIN
+    CTEXT           "",IDC_EASTER,237,359,193,15,0,WS_EX_STATICEDGE
+    CTEXT           "",IDC_MYSTERY0,237,449,193,15,0,WS_EX_STATICEDGE
+    CTEXT           "",IDC_ASHWEDNESDAY,238,340,277,16,0,WS_EX_STATICEDGE
+    CTEXT           "",IDC_FIRSTADVENT,237,411,284,16,0,WS_EX_STATICEDGE
+    LTEXT           "",IDC_PRAYER,238,6,217,329,0,WS_EX_STATICEDGE
+    CTEXT           "",IDC_ASCENSION,237,376,282,16,0,WS_EX_STATICEDGE
+    CTEXT           "",IDC_PENTECOST,237,394,193,14,0,WS_EX_STATICEDGE
+    CTEXT           "",IDC_CHRISTMAS,237,429,283,17,0,WS_EX_STATICEDGE
+    CTEXT           "",IDC_MYSTERY1,485,71,197,29
+    CTEXT           "",IDC_MYSTERY2,475,103,217,29
+    CTEXT           "",IDC_MYSTERY3,475,135,216,28
+    CTEXT           "",IDC_MYSTERY4,487,166,193,27
+    CTEXT           "",IDC_MYSTERY5,502,197,162,27
+    PUSHBUTTON      "<- Previous Prayer",IDC_PREVIOUS,486,453,79,16,BS_FLAT
+    PUSHBUTTON      "Next Prayer ->",IDC_NEXT,598,453,79,16,BS_FLAT
+    CONTROL         "",IDC_MONTHCALENDAR,"SysDateTimePick32",DTS_RIGHTALIGN | DTS_LONGDATEFORMAT | WS_TABSTOP,237,469,155,19
+    PUSHBUTTON      "<- Previous Decade",IDC_PREVIOUS2,486,472,79,16,BS_FLAT
+    PUSHBUTTON      "Next Decade ->",IDC_NEXT2,598,472,79,16,BS_FLAT
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,1
+ PRODUCTVERSION 1,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x1L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904e4"
+        BEGIN
+            VALUE "CompanyName", "Heaven has no corporation!"
+            VALUE "FileDescription", "A program to aid in praying the rosary"
+            VALUE "FileVersion", "1.0.0.1"
+            VALUE "InternalName", "Rosary.exe"
+            VALUE "LegalCopyright", "(c) 2006 Christopher Pitstick.  All rights reserved."
+            VALUE "OriginalFilename", "Rosary.exe"
+            VALUE "ProductName", "Rosary"
+            VALUE "ProductVersion", "1.0.0.1"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1252
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO 
+BEGIN
+    IDD_ABOUTBOX, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 228
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 107
+    END
+
+    IDD_ROSARY_DIALOG, DIALOG
+    BEGIN
+        RIGHTMARGIN, 724
+        BOTTOMMARGIN, 488
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// RT_MANIFEST
+//
+
+IDR_MANIFEST            RT_MANIFEST             "res\\Rosary.manifest"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDR_MAINFRAME           ICON                    "res\\Rosary.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE 
+BEGIN
+    IDS_ABOUTBOX            "&About Rosary..."
+    IDS_HOLYQUEEN           "HAIL, HOLY QUEEN, Mother of Mercy, our life, our sweetness and our hope! To thee do we cry, poor banished children of Eve; to thee do we send up our sighs, mourning and weeping in this valley of tears. Turn then, most gracious advocate, thine eyes of mercy toward us, and after this our exile, show unto us the blessed fruit of thy womb, Jesus. O clement, O loving, O sweet Virgin Mary!\n\nV. Pray for us, O Holy Mother of God.\n\nR. That we may be made worthy of the promises of Christ.\n\nLet us pray. O GOD, whose only begotten Son, by His life, death, and resurrection, has purchased for us the rewards of eternal life, grant, we beseech Thee, that meditating upon these mysteries of the Most Holy Rosary of the Blessed Virgin Mary, we may imitate what they contain and obtain what they promise, through the same Christ Our Lord. Amen."
+    IDS_MICHAEL             "St. Michael the Archangel, defend us in battle. Be our defense against the wickedness and snares of the Devil. May God rebuke him, we humbly pray, and do thou, O Prince of the heavenly hosts, by the power of God, thrust into hell Satan, and all the evil spirits, who prowl about the world seeking the ruin of souls. Amen."
+    IDS_HAILMARY            "Hail Mary, Full of Grace, The Lord is with thee. Blessed art thou among women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners now, and at the hour of death. Amen."
+    IDS_OURFATHER           "Our father, who art in heaven; hallowed be Thy name; Thy kingdom come; Thy will be done on earth as it is in heaven. Give us this day our daily bread; and forgive us our trespasses as we forgive those who trespass against us, and lead us not into temptation; but deliver us from evil. Amen. "
+    IDS_GLORYBE             "Glory be to the Father, and to the Son, and to the Holy Spirit. As it was in the beginning, is now, and ever shall be, world without end. Amen. "
+    IDS_APOSTLE             "I believe in God, the Father Almighty, Creator of heaven and earth; and in Jesus Christ, His only Son, our Lord; Who was conceived by the Holy Spirit, born of the Virgin Mary, suffered under Pontius Pilate, was crucified, died, and was buried. He descended into hell; the third day He arose again from the dead. He ascended into heaven, and sits at the right hand of God, the Father Almighty; from thence He shall come to judge the living and the dead. I believe in the Holy Spirit, the Holy Catholic Church, the communion of Saints, the forgiveness of sins, the resurrection of the body and life everlasting. Amen. "
+    IDS_FATIMA              "Oh my Jesus, forgive us our sins. Save us from the fires of hell.  Lead all souls to Heaven, specially those in most need of your mercy."
+    IDS_APOSTLE_NAME        "Apostles' Creed"
+    IDS_OURFATHER_NAME      "Our Father"
+    IDS_HAILMARY_NAME       "Hail Mary"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_MEMORARE            "Remember, O Most Gracious Virgin Mary, that never was it known that anyone who fled to Thy protection, implored Thy help or sought Thy intercession, was left unaided. Inspired by this confidence, I fly unto Thee, O Virgin of Virgins, my Mother; to Thee do I come, before thee I kneel, sinful and sorrowful. O Mother of the Word Incarnate, despise not my petitions, but in Thy clemency, hear and answer me. Amen."
+    IDS_MEMORARE_NAME       "Memorare"
+    IDS_FATIMA_NAME         "Fatima"
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_GLORYBE_NAME        "Glory Be"
+    IDS_HOLYQUEEN_NAME      "Hail Holy Queen"
+    IDS_MICHAEL_NAME        "St. Michael"
+END
+
+#endif    // English (U.S.) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+LANGUAGE 9, 1
+#pragma code_page(1252)
+#include "res\Rosary.rc2"  // non-Microsoft Visual C++ edited resources
+#include "afxres.rc"         // Standard components
+#endif
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+
